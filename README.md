@@ -139,13 +139,20 @@ Las lecturas de **/api/attendance/roster** y **/api/assessments/{id}/grades** de
 
 Los listados **/api/attendance**, **/api/grades** y **/api/legacy** aceptan **page** y **size**. Las páginas comienzan en 1 y **size** puede ir de 1 a 200, con un valor predeterminado de 100. **X-Has-More** indica si hay otra página. Las descargas de asistencia por curso y de calificaciones aplican los filtros al conjunto completo. El CSV de asistencias antiguas incluye todo su historial. Las fechas admiten años entre 0001 y 9999.
 
-## Autor
+## AUTOR DEL REPOSITORIO
 
-© 2026 *James Rios* · [@James20i789 en GitHub](https://github.com/James20i789)  · Responsable de este repositorio
+<table>
+  <tr>
+    <td align="center" valign="middle" width="120">
+      <a href="https://github.com/James20i789"><img src="https://avatars.githubusercontent.com/u/197356014?v=4" width="92" height="92" alt="Avatar de James Rios"></a>
+    </td>
+    <td valign="middle">
+      <strong><code> JamesRios</code></strong><br>
+     Programador en formación <strong> | Desarrollo - Sistema de Gestión Académica </strong>.
+      <br><br>
+      <a href="https://github.com/James20i789">@James20i789</a> · <a href="https://www.instagram.com/jamechouu.rs__/">Instagram</a> · <a href="https://web.facebook.com/james.alfredo.3979489/">Facebook</a>
+    </td>
+  </tr>
+</table>
 
-
-<a href="https://github.com/James20i789"><img src="https://avatars.githubusercontent.com/u/197356014?v=4" width="64" height="64" alt="Avatar de James Rios"></a>
-
-- *Usuario y perfil de GitHub* · [@James20i789](https://github.com/James20i789)
-- *Biografía pública* · Programador en desarrollo
-- *Redes enlazadas en el perfil* · [Instagram](https://www.instagram.com/jamechouu.rs__/) y [Facebook](https://web.facebook.com/james.alfredo.3979489/)
+<sub>© 2026 James Rios</sub>
